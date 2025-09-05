@@ -1,6 +1,6 @@
 # Enhancing Night-time Object Detection via Joint-Teacher: An Unsupervised Domain Adaptation Approach
 
-The official implementation for **JEnhancing Night-time Object Detection via Joint-Teacher: An Unsupervised Domain Adaptation Approach**
+The official implementation for **Enhancing Night-time Object Detection via Joint-Teacher: An Unsupervised Domain Adaptation Approach**
 
 ## Results
 
